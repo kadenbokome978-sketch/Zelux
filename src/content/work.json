@@ -20,6 +20,26 @@
     "barInk": "#e9e2d8"
   },
   {
+    "_note": "PLACEHOLDER: replace with James Green Sports once live (est. Dec 2026) and Clause 8.4 applies. Do not publish before launch or if James opts out in writing.",
+    "index": "03",
+    "title": "James Green Sports",
+    "sector": "Tennis, padel & pickleball coaching · Hayling Island",
+    "status": "Preview · Client",
+    "friction": "A Head Coach at Seacourt Sports Club whose bookings, kit sales and enquiries were spread across messages, Linktree and the club app.",
+    "built": "Designed and built the website: one page per sport, juniors and parties, a clear Book a session path to the club's booking app, an enquiry form and a merch shop.",
+    "outcome": "Built and in preview, shown with James's permission. Moving to its own domain next.",
+    "isPlaceholder": false,
+    "href": "https://jamesgreensports-preview.vercel.app",
+    "image": "/work/jgs-desktop.webp",
+    "imageMobile": "/work/jgs-mobile.webp",
+    "desktopLong": "/work/jgs-desktop-long.webp",
+    "mobileLong": "/work/jgs-mobile-long.webp",
+    "frame": "#0a0f0c",
+    "bar": "#121816",
+    "barInk": "#a8b3ab",
+    "linkLabel": "Visit the site"
+  },
+  {
     "index": "02",
     "title": "KrapMaps",
     "sector": "Founder work · Community bin map app",
@@ -37,17 +57,5 @@
     "frame": "#22040f",
     "bar": "#fbd3e2",
     "barInk": "#22040f"
-  },
-  {
-    "_note": "PLACEHOLDER: replace with James Green Sports once live (est. Dec 2026) and Clause 8.4 applies. Do not publish before launch or if James opts out in writing.",
-    "index": "03",
-    "title": "Sports coaching platform",
-    "sector": "Coaching · Sport",
-    "status": "In build · Launch est. Dec 2026",
-    "friction": "Bookings and payments handled by message, with no single place for clients to book, pay or buy kit.",
-    "built": "Bespoke coaching site with online booking and payments, plus an integrated merch shop.",
-    "outcome": "Case study published after launch.",
-    "isPlaceholder": true,
-    "href": null
   }
 ]

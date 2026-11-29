@@ -18,10 +18,11 @@ const themes: Record<string, Theme> = {
   forge: { bg: '#1c1b19', ink: '#f4efe7', muted: '#c9c1b6', accent: '#f08a4b', line: '#3a3732' },
   krapmaps: { bg: '#c42862', ink: '#ffffff', muted: '#fde4ee', accent: '#ffffff', line: '#d9528a' },
   sport: { bg: '#0f172a', ink: '#f1f5f9', muted: '#a5b1c4', accent: '#6ea0ff', line: '#263352' },
+  jgs: { bg: '#0a0f0c', ink: '#f3f5f2', muted: '#a8b3ab', accent: '#6baa42', line: '#1e2a22' },
   groomer: { bg: '#fbe9e2', ink: '#3b1f2b', muted: '#6b4452', accent: '#a8325a', line: '#ebc3b6' },
   bakery: { bg: '#241e1a', ink: '#f6ecdf', muted: '#cdbfae', accent: '#e8c07a', line: '#3d332c' },
 };
-const themeFor = (w: Work) => (w.title === 'Forge' ? themes.forge : w.title === 'KrapMaps' ? themes.krapmaps : themes.sport);
+const themeFor = (w: Work) => (w.title === 'Forge' ? themes.forge : w.title === 'KrapMaps' ? themes.krapmaps : w.title === 'James Green Sports' ? themes.jgs : themes.sport);
 
 const live = (work as Work[]).filter((w) => !w.isPlaceholder);
 const reserved = (work as Work[]).filter((w) => w.isPlaceholder);
@@ -32,7 +33,7 @@ const slides: Slide[] = [
   { kind: 'concept', variant: 'bakery', title: 'Corner Loaf', sector: 'Bakery', body: 'Order tonight, collect from 7:30 without queueing. Built around one job: selling tomorrow’s bake before it’s baked.', theme: themes.bakery },
 ];
 const host = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '');
-const badge = (w: Work) => (w.isPlaceholder ? 'In build' : w.status.includes('Co-founded') ? 'Live · Co-founded' : 'Live · Client');
+const badge = (w: Work) => (w.isPlaceholder ? 'In build' : w.status.includes('Co-founded') ? 'Live · Co-founded' : w.status.includes('Preview') ? 'Preview · Client' : 'Live · Client');
 ---
 <section class="pc" aria-roledescription="carousel" aria-label="Projects" data-carousel>
   <div class="pc-track" data-lenis-prevent tabindex="0" role="region" aria-label="Projects, scroll sideways or use the arrow buttons">
@@ -53,7 +54,7 @@ const badge = (w: Work) => (w.isPlaceholder ? 'In build' : w.status.includes('Co
               <p class="pc-body pc-friction">{s.item.friction}</p>
               <p class="pc-body"><strong>{s.item.isPlaceholder ? 'Being built: ' : 'What I built: '}</strong>{s.item.built}</p>
               {s.item.href && (
-                <a class="pc-link" href={s.item.href} target="_blank" rel="noopener">Visit {host(s.item.href)} <span aria-hidden="true">↗</span></a>
+                <a class="pc-link" href={s.item.href} target="_blank" rel="noopener">{(s.item as { linkLabel?: string }).linkLabel ?? `Visit ${host(s.item.href)}`} <span aria-hidden="true">↗</span></a>
               )}
             </>
           ) : (
@@ -195,6 +196,8 @@ const badge = (w: Work) => (w.isPlaceholder ? 'In build' : w.status.includes('Co
     .pc-controls { margin-top: 0.75rem; }
   }
   @media (max-width: 640px) and (max-height: 600px) {
+    .pc-title { font-size: 1.5rem; }
+    .pc-sector { font-size: 0.8125rem; }
     .pc-visual :global(.ss-view) { aspect-ratio: 16 / 8.5; }
     .pc-concept { transform: scale(0.5); margin-bottom: calc(-505px * 0.5 - 80px); }
     .pc-sheet li:nth-child(n + 4) { display: none; }

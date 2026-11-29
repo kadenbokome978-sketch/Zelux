@@ -14,15 +14,16 @@ const building = (work as Item[]).filter((w) => w.isPlaceholder);
 const tint: Record<string, { bg: string; ink: string; muted: string; line: string }> = {
   Forge: { bg: '#1c1b19', ink: '#f4efe7', muted: '#c9c1b6', line: '#3a3732' },
   KrapMaps: { bg: '#c42862', ink: '#ffffff', muted: '#fde4ee', line: '#d9528a' },
+  'James Green Sports': { bg: '#0a0f0c', ink: '#f3f5f2', muted: '#a8b3ab', line: '#1e2a22' },
 };
 const host = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '');
 ---
 <Base
-  title="Web Design Portfolio: Forge & KrapMaps | Zelux"
-  description="Websites and systems built by Zelux, shown with permission: Forge, a mobile welder in Havant, and KrapMaps. No invented logos or stats."
+  title="Web Design Portfolio: Hampshire Projects | Zelux"
+  description="Websites built by Zelux, shown with permission: Forge, a mobile welder in Havant, James Green Sports on Hayling Island, and KrapMaps."
 >
   <section class="first-screen container-z pb-8 pt-8 md:pb-14 md:pt-20">
-    <SectionHead as="h1" eyebrow="Portfolio" title="Real projects." italic="Real permission." intro="Every client project here is live and shown with the owner's say-so. Builds in progress and concepts are labelled as such." />
+    <SectionHead as="h1" eyebrow="Portfolio" title="Real projects." italic="Real permission." intro="Every client project here is shown with the owner's say-so. Previews and concepts are labelled as such." />
   </section>
 
   <div class="container-z grid gap-4 pb-10 md:gap-6 md:pb-20">
@@ -32,7 +33,7 @@ const host = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '');
         <article class="overflow-hidden rounded-[calc(var(--radius-card)+0.5rem)]" style={`background:${t.bg};color:${t.ink}`} data-reveal>
           <div class="grid items-center gap-8 lg:grid-cols-12">
             <div class:list={['p-5 md:p-10 lg:col-span-5', i % 2 === 1 && 'lg:order-2']}>
-              <span class="inline-flex rounded-full border px-3 py-1 font-mono text-[0.6875rem] uppercase tracking-[0.12em]" style={`border-color:${t.line}`}>{w.status.includes('Co-founded') ? 'Live · Co-founded' : 'Live · Client'}</span>
+              <span class="inline-flex rounded-full border px-3 py-1 font-mono text-[0.6875rem] uppercase tracking-[0.12em]" style={`border-color:${t.line}`}>{w.status.includes('Co-founded') ? 'Live · Co-founded' : w.status.includes('Preview') ? 'Preview · Client' : 'Live · Client'}</span>
               <h2 class:list={['mt-4 font-serif text-[clamp(2rem,4vw,3.25rem)] leading-none tracking-[-0.03em]', w.title === 'KrapMaps' && 'font-krap']}>{w.title}</h2>
               <p class="mt-2 text-[0.9375rem]" style={`color:${t.muted}`}>{w.sector}</p>
               <dl class="mt-5 grid gap-5 md:mt-8">
@@ -44,7 +45,7 @@ const host = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '');
                 ))}
               </dl>
               {w.href && (
-                <a href={w.href} target="_blank" rel="noopener" class="mt-6 inline-flex min-h-11 items-center gap-2 rounded-full px-5 text-[0.9375rem] font-semibold md:mt-8" style={`background:${t.ink};color:${t.bg}`}>Visit {host(w.href)} <span aria-hidden="true">↗</span></a>
+                <a href={w.href} target="_blank" rel="noopener" class="mt-6 inline-flex min-h-11 items-center gap-2 rounded-full px-5 text-[0.9375rem] font-semibold md:mt-8" style={`background:${t.ink};color:${t.bg}`}>{(w as { linkLabel?: string }).linkLabel ?? `Visit ${host(w.href)}`} <span aria-hidden="true">↗</span></a>
               )}
             </div>
             {w.desktopLong && (
@@ -60,7 +61,7 @@ const host = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '');
 
   <section class="border-t border-hairline bg-surface">
     <div class="container-z grid gap-10 py-14 md:py-20 lg:grid-cols-12">
-      <div class="min-w-0 lg:col-span-4" data-reveal>
+      {building.length > 0 && <div class="min-w-0 lg:col-span-4" data-reveal>
         <h2 class="h-section">On the bench right now.</h2>
         {building.map((w) => (
           <div class="mt-6 rounded-card border border-hairline bg-paper p-6">
@@ -71,8 +72,8 @@ const host = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '');
           </div>
         ))}
         <a href={`/book?need=${encodeURIComponent("I'd like a preview of a build in progress.")}#enquiry`} class="btn-ghost mt-4">Ask for a live preview <span class="ml-1.5" aria-hidden="true">→</span></a>
-      </div>
-      <div class="min-w-0 lg:col-span-8" data-reveal style="--d:60ms">
+      </div>}
+      <div class:list={['min-w-0', building.length > 0 ? 'lg:col-span-8' : 'lg:col-span-12']} data-reveal style="--d:60ms">
         <h2 class="font-serif text-[1.625rem] text-ink">Concept builds</h2>
         <p class="body mt-2 max-w-[52ch]">The kind of site I build, each one around a single job.</p>
         <div class="cp-seg" role="tablist" aria-label="Concept builds">
