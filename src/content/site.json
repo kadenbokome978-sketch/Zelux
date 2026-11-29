@@ -174,5 +174,10 @@
     "short": "Live in 7 days or £100 off.",
     "terms": "Sites up to 5 pages go live within 7 days, or you get £100 off the final invoice. The seven days start once the quote is accepted and your copy, photos and logins are in, and pause while a design is waiting on your feedback."
   },
-  "_calNote": "Set PUBLIC_CAL_LINK in Vercel (or calLink here) to your Cal.com username/event, e.g. zelux/20min. 'none' or empty hides the calendar."
+  "_calNote": "Set PUBLIC_CAL_LINK in Vercel (or calLink here) to your Cal.com username/event, e.g. zelux/20min. 'none' or empty hides the calendar.",
+  "photo": {
+    "src": "/kaden-placeholder.svg",
+    "alt": "",
+    "_note": "Swap src for a real photo (e.g. /kaden.webp, square, at least 600px) and set alt to 'Kaden Bokome'. Empty alt keeps the placeholder hidden from screen readers."
+  }
 }
