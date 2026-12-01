@@ -15,7 +15,7 @@ Every page has one job: get the right visitor to book the free 20-minute call (`
 4. **What you get:** services or scope in business language, with what's included and what isn't.
 5. **Proof:** real work only (WorkShowcase / CaseCard), honest placeholders if there's none yet.
 6. **Risk reversal:** 7-day guarantee, fixed price, no VAT, you own everything, no lock-in.
-7. **Process:** the four steps with timings (Day 1 call, quote in 48 hours, live within 7 days, handover).
+7. **Process:** the four steps with timings (Day 1 call, quote in 24 hours, live within 7 days, handover).
 8. **Objections:** FAQ in plain answers.
 9. **Next step:** ClosingBand with the CTA.
 

@@ -32,7 +32,7 @@
       "index": "03",
       "label": "Zero bloat",
       "title": "Clean scope, clear price.",
-      "body": "A fixed quote within 48 hours of an intro call. You own your domain, your accounts and your code."
+      "body": "A fixed quote within 24 hours of an intro call. You own your domain, your accounts and your code."
     }
   ],
   "steps": [
@@ -43,7 +43,7 @@
     },
     {
       "index": "02",
-      "title": "Within 48 hours: fixed quote",
+      "title": "Within 24 hours: fixed quote",
       "body": "Exactly what gets built, when, and for what fixed price. No pressure to decide."
     },
     {
@@ -72,14 +72,14 @@
     "_note": "Switch mode to 'guide' to show the guide-range copy instead.",
     "fixedQuote": {
       "title": "One fixed price. Agreed before work starts.",
-      "body": "Every build gets one fixed price, in writing, within 48 hours of the call, because it's scoped before it's quoted. No day rates, no surprise invoices, no VAT on top: the number you see is the number you pay."
+      "body": "Every build gets one fixed price, in writing, within 24 hours of the call, because it's scoped before it's quoted. No day rates, no surprise invoices, no VAT on top: the number you see is the number you pay."
     },
     "guide": {
       "title": "Clear, fixed-scope pricing.",
       "body": "Bespoke websites start from £900 (no VAT charged), with optional rolling monthly care after launch. Automation builds are scoped to size after a 20-minute call."
     },
     "points": [
-      "Fixed quote in 48 hours",
+      "Fixed quote in 24 hours",
       "Live in 7 days or £100 off",
       "No VAT charged",
       "You own everything"
@@ -90,7 +90,7 @@
     "body": "Twenty minutes, free, no pitch. Tell me what's costing you time or work, and I'll tell you plainly whether I can fix it and what it would cost."
   },
   "speed": [
-    "Fixed quote in 48 hours",
+    "Fixed quote in 24 hours",
     "Live in 7 days, guaranteed",
     "No VAT on top"
   ],
@@ -103,7 +103,7 @@
         "label": "Save time",
         "points": [
           {
-            "t": "Quote in 48 hours, live in 7 days",
+            "t": "Quote in 24 hours, live in 7 days",
             "b": "One 20-minute call, then a fixed written quote. Sites up to 5 pages are live within a week, guaranteed."
           },
           {

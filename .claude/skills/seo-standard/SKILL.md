@@ -48,7 +48,7 @@ Every site NEXUS builds follows this. Based on AgriciDaniel/claude-seo and Illyi
 
 ## AI search (GEO)
 
-Google: optimising for AI search is still SEO. So: clear one-paragraph answers near the top of service pages, plain "Zelux is…" definitions, real facts (48-hour quote, 7-day guarantee), question-style FAQ headings, brand mentions off-site (LinkedIn, YouTube, Reddit). No llms.txt or "AI chunking" tricks (Google says they don't help).
+Google: optimising for AI search is still SEO. So: clear one-paragraph answers near the top of service pages, plain "Zelux is…" definitions, real facts (24-hour quote, 7-day guarantee), question-style FAQ headings, brand mentions off-site (LinkedIn, YouTube, Reddit). No llms.txt or "AI chunking" tricks (Google says they don't help).
 
 ## Not used
 

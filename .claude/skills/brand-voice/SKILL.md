@@ -44,7 +44,7 @@ seamless, elevate, unlock, robust, cutting-edge, game-changing, innovative, leve
 
 ## Facts you can state (keep in sync with src/content/site.json)
 
-- Fixed written quote within 48 hours of a 20-minute call. The call is free.
+- Fixed written quote within 24 hours of a 20-minute call. The call is free.
 - **7-day guarantee:** sites up to 5 pages go live within 7 days, or £100 off the final invoice. The clock starts once the quote is accepted and copy, photos and logins are in, and pauses while a design waits on client feedback. Bigger sites and shops get a fixed date in the quote.
 - Not VAT registered: the quoted price is the total price.
 - Fixed price, staged payments, no day rates.
@@ -77,6 +77,6 @@ Kaden's standing rule for all NEXUS writing. Copy removes doubt, makes the next 
 9. **Customer words**: use phrases clients actually say (calls, emails, reviews). Save them in the brain as they come in.
 10. **"Because"**: give the reason ("a fixed price, because it's scoped on the call first").
 
-**Proof that exists today (use only these):** Forge (live client, Dean approved), KrapMaps (co-founded with Harley Treagust), fixed quote within 48 hours, live in 7 days or £100 off (sites up to 5 pages), no VAT, staged payments, rolling care with 30 days' notice, direct with Kaden. No client counts, results figures, testimonials, review stars, capacity limits or countdowns until they're real and Kaden approves them.
+**Proof that exists today (use only these):** Forge (live client, Dean approved), KrapMaps (co-founded with Harley Treagust), fixed quote within 24 hours, live in 7 days or £100 off (sites up to 5 pages), no VAT, staged payments, rolling care with 30 days' notice, direct with Kaden. No client counts, results figures, testimonials, review stars, capacity limits or countdowns until they're real and Kaden approves them.
 
 **Never:** fake scarcity or timers, invented stats or testimonials, "10x" claims, generic agency words (streamline, seamless, leverage, solutions, unlock, elevate, cutting-edge, empower), more than one competing CTA at the point of decision, long forms before value.
