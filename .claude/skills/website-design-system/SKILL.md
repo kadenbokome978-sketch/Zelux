@@ -67,3 +67,7 @@ All copy lives in `src/content/*.json`. Components read from there; don't hardco
 ## Before you finish
 
 Run `npm run build && npm run check` and look at a screenshot at 390px and 1440px.
+
+## Photos
+
+Sample photos (Unsplash, free licence) sit in `public/photos/sample-*.webp` inside a `.sample-photo` figure with a "Sample photo" tag, desktop/tablet only. Solo scenes only (no teams or offices: Zelux is one person) and never a stranger's face where Kaden's should be (his portrait stays the silhouette until his photo arrives). Replace each with Kaden's own photo of the same framing and drop the tag.
