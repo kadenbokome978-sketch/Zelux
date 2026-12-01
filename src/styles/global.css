@@ -372,3 +372,6 @@ h1 em, h2 em, h3 em { font-style: normal; }
 .sample-photo { position: relative; margin-inline: 0; overflow: hidden; border-radius: var(--radius-card); }
 .sample-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .sample-photo figcaption { position: absolute; top: 0.6rem; left: 0.6rem; padding: 0.2rem 0.55rem; border-radius: 999px; background: rgb(15 23 42 / 0.7); color: #f1f5f9; font-family: var(--font-mono); font-size: 0.625rem; letter-spacing: 0.1em; text-transform: uppercase; }
+
+.proof-name { font-weight: 600; font-size: 0.9375rem; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; transition: text-decoration-color var(--dur-fast); }
+.proof-name:hover { text-decoration-color: currentColor; }

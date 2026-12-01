@@ -51,6 +51,14 @@ const pricing = site.pricing.mode === 'guide' ? site.pricing.guide : site.pricin
               <li class="flex items-center gap-2.5"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" class="text-accent"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.75" /></svg>{t}</li>
             ))}
           </ul>
+          <p class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.8125rem] text-ink-3 max-md:hidden" aria-label="Built for Forge, James Green Sports and KrapMaps" data-reveal style="--d:240ms">
+            <span>Built for</span>
+            <a href="/portfolio" class="proof-name" style="font-family: var(--font-serif); color:#1c1b19">Forge</a>
+            <span aria-hidden="true">·</span>
+            <a href="/portfolio" class="proof-name" style="font-family: var(--font-serif); color:#0a0f0c">James Green Sports</a>
+            <span aria-hidden="true">·</span>
+            <a href="/portfolio" class="proof-name font-krap" style="color:#c42862">KrapMaps</a>
+          </p>
         </div>
         <div class="tryit-slot mx-auto w-full max-w-[26rem] self-start md:col-span-7 md:col-start-1 md:row-start-2 md:mx-0 md:mt-0 md:max-w-[34rem] lg:col-span-6" data-reveal style="--d:250ms">
           <TryIt />
