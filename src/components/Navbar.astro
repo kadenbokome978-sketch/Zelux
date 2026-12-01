@@ -10,7 +10,7 @@ const links = [
 ];
 const isActive = (href: string) => href !== '/#about' && currentPath.startsWith(href);
 ---
-<header class="sticky top-0 z-50 border-b border-hairline bg-canvas/85 backdrop-blur-md supports-[backdrop-filter]:bg-canvas/70">
+<header class="sticky top-0 z-50 border-b border-hairline bg-canvas/95 backdrop-blur-md supports-[backdrop-filter]:bg-canvas/90">
   <div class="container-z flex h-16 items-center justify-between">
     <a href="/" class="flex min-h-11 items-center" aria-label="Zelux home"><Wordmark /></a>
 
@@ -74,6 +74,7 @@ const isActive = (href: string) => href !== '/#about' && currentPath.startsWith(
     btn.setAttribute('aria-expanded', String(open));
     btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     menu.classList.toggle('hidden', !open);
+    document.documentElement.classList.toggle('menu-open', open);
     document.body.style.overflow = open ? 'hidden' : '';
     if (open) window.lenis?.stop(); else window.lenis?.start();
     if (open) menu.querySelector<HTMLElement>('a')?.focus();

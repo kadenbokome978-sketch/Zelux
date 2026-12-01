@@ -51,13 +51,13 @@ const pricing = site.pricing.mode === 'guide' ? site.pricing.guide : site.pricin
               <li class="flex items-center gap-2.5"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" class="text-accent"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.75" /></svg>{t}</li>
             ))}
           </ul>
-          <p class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.8125rem] text-ink-3 max-md:hidden" aria-label="Built for Forge, James Green Sports and KrapMaps" data-reveal style="--d:240ms">
-            <span>Built for</span>
-            <a href="/portfolio" class="proof-name" style="font-family: var(--font-serif); color:#1c1b19">Forge</a>
+          <p class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.8125rem] text-ink-3 max-md:hidden" aria-label="Recent work: Forge, James Green Sports, and KrapMaps (co-founded)" data-reveal style="--d:240ms">
+            <span>Recent work:</span>
+            <a href="/portfolio" class="proof-name">Forge</a>
             <span aria-hidden="true">·</span>
-            <a href="/portfolio" class="proof-name" style="font-family: var(--font-serif); color:#0a0f0c">James Green Sports</a>
+            <a href="/portfolio" class="proof-name">James Green Sports</a>
             <span aria-hidden="true">·</span>
-            <a href="/portfolio" class="proof-name font-krap" style="color:#c42862">KrapMaps</a>
+            <a href="/portfolio" class="proof-name">KrapMaps</a><span class="text-ink-3">(co-founded)</span>
           </p>
         </div>
         <div class="tryit-slot mx-auto w-full max-w-[26rem] self-start md:col-span-7 md:col-start-1 md:row-start-2 md:mx-0 md:mt-0 md:max-w-[34rem] lg:col-span-6" data-reveal style="--d:250ms">
@@ -88,7 +88,7 @@ const pricing = site.pricing.mode === 'guide' ? site.pricing.guide : site.pricin
         <ul class="mt-3 divide-y divide-deep-line border-y border-deep-line md:mt-4">
           {site.promises.items.map((t, i) => (
             <li class="flex items-center gap-3 py-2 text-[0.875rem] leading-relaxed text-deep-ink-2 sm:gap-4 sm:py-3.5 sm:text-[0.9375rem]">
-              <span class="grid h-8 w-8 shrink-0 place-items-center rounded-[10px] bg-deep-2 sm:h-9 sm:w-9 sm:rounded-[11px] text-accent-on-deep ring-1 ring-deep-line" aria-hidden="true">
+              <span class="grid h-8 w-8 shrink-0 place-items-center rounded-[10px] bg-[#1d2b4d] sm:h-9 sm:w-9 sm:rounded-[11px] text-[#9cc0ff] ring-1 ring-[#33456e]" aria-hidden="true">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d={promiseIcons[i % promiseIcons.length]} /></svg>
               </span>
               <span class="pt-1 sm:pt-1.5"><span class="md:hidden">{site.promises.short[i]}</span><span class="max-md:hidden">{t}</span></span>
@@ -116,7 +116,7 @@ const pricing = site.pricing.mode === 'guide' ? site.pricing.guide : site.pricin
       <div class="max-w-[46rem]" data-reveal>
         <p class="eyebrow">Try it</p>
         <h2 class="h-section mt-3 md:mt-4">Which job is costing you the most time?</h2>
-        <p class="body mt-4 max-md:hidden">Pick the one you'd hand over first. See exactly how it would run, where you stay in control, and what it plugs into. It takes about 30 seconds. <a href="/services#automations" class="text-ink underline decoration-hairline-strong underline-offset-4 hover:text-accent">See all ten automations</a>.</p>
+        <p class="body mt-4 max-md:hidden">Pick the one you'd hand over first. See exactly how it would run, where you stay in control, and what it plugs into. It takes about 30 seconds. <a href="/services#automations" class="text-ink underline decoration-hairline-strong underline-offset-4 hover:text-accent">See them all</a>.</p>
       </div>
       <div class="mt-5 md:mt-12" data-reveal style="--d:90ms"><Detector /></div>
     </div>
@@ -138,7 +138,7 @@ const pricing = site.pricing.mode === 'guide' ? site.pricing.guide : site.pricin
     <div class="container-z py-6 md:py-24">
       <div class="flex flex-wrap items-end justify-between gap-4" data-reveal>
         <div>
-          <h2 class="h-section max-md:sr-only">Real projects, shown with permission.</h2>
+          <h2 class="h-section max-md:sr-only">Sites out there winning work.</h2>
           <p class="body mt-3 max-w-[52ch] max-md:hidden">Forge, James Green Sports and KrapMaps, each shown with the owner's say-so. The last two slides are labelled concepts.</p>
         </div>
         <a href="/portfolio" class="btn-ghost max-md:hidden">Full portfolio →</a>
@@ -215,7 +215,7 @@ const pricing = site.pricing.mode === 'guide' ? site.pricing.guide : site.pricin
         <div>
           <p class="eyebrow max-md:hidden">Why Zelux exists</p>
           <p class="font-serif text-[clamp(1.3rem,3.2vw,2.625rem)] leading-[1.15] md:mt-4 tracking-[-0.03em] text-ink">
-            Most small businesses get stuck between <span class="text-ink-3">cheap templates</span> and <span class="text-ink-3">£10,000 agencies.</span> <span class="text-accent">Zelux is the bit in between.</span>
+            A DIY site doesn't answer at 9pm. <span class="text-ink-3">An agency wants £10,000 and three months.</span> <span class="text-accent">I build the one that books the job while you're busy on one.</span>
           </p>
           <p class="body mt-5 max-w-[58ch] max-md:hidden">{site.about.detail}</p>
         </div>
@@ -245,6 +245,13 @@ const pricing = site.pricing.mode === 'guide' ? site.pricing.guide : site.pricin
       <div class="md:col-span-4" data-reveal>
         <h2 class="h-section">Straight answers.</h2>
         <p class="body mt-4 max-w-[34ch] max-md:hidden">Something not covered? Ask me at <a href={`mailto:${site.email}`} class="text-ink underline decoration-hairline-strong underline-offset-4 hover:text-accent">{site.email}</a>.</p>
+        <div class="mt-8 hidden max-w-[22rem] items-center gap-4 rounded-card border border-hairline bg-paper p-4 md:flex">
+          <img src={site.photo.src} alt="" width="56" height="56" loading="lazy" class="h-14 w-14 shrink-0 rounded-2xl object-cover" aria-hidden="true" />
+          <div>
+            <p class="text-[0.9375rem] font-semibold text-ink">Still weighing it up?</p>
+            <a href="/book" class="mt-1 inline-flex min-h-11 items-center text-sm font-semibold text-accent-hover hover:text-accent">Ask me on a free 20-min call →</a>
+          </div>
+        </div>
       </div>
       <div class="md:col-span-8"><Faq /></div>
     </div>

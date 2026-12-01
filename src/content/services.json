@@ -3,13 +3,13 @@
     "index": "01",
     "slug": "websites",
     "title": "Websites that bring in work",
-    "summary": "A fast, phone-first site built around one job: turning visitors into enquiries, bookings or sales. Copy structure, booking or payments, and search basics are included.",
+    "summary": "A fast, phone-first site built around one job: turning visitors into enquiries, bookings or sales. Copy structure, booking or payments, and being found on Google are included.",
     "bestFor": "Your current site looks dated on a phone, hides what you actually do, or relies on back-and-forth emails just to book a slot.",
     "included": [
       "Page structure and copy guidance written around how your buyers decide",
       "Custom design, built mobile-first and tested on real phones and tablets",
       "Online booking, enquiry forms or payments wired in",
-      "SEO foundations: titles, descriptions, sitemap, structured data",
+      "Set up to be found on Google: page titles, descriptions, sitemap and business details",
       "Hosting setup on your own accounts, plus domain and DNS",
       "A short handover so you can edit your own content"
     ],
@@ -23,7 +23,7 @@
     "chips": [
       "Mobile-first design",
       "Booking or payments",
-      "SEO foundations"
+      "Found on Google"
     ]
   },
   {
@@ -44,7 +44,7 @@
       "Replacing systems that already work well",
       "Software licences (these sit in your name, at your cost)"
     ],
-    "timeline": "Scoped to size. Most focused workflows ship within 1–2 weeks.",
+    "timeline": "Scoped to size. Most focused workflows ship within 1‑2 weeks.",
     "tag": "1–2 weeks per workflow",
     "chips": [
       "Enquiry routing",

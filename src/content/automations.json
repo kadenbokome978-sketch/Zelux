@@ -7,7 +7,11 @@
     "icon": "quotes",
     "seoTitle": "Automated email follow-ups",
     "blueprint": "quotes",
-    "metaDescription": "Every quote gets a friendly check-in after 3 days and a last nudge after a week, so none go cold. Set up around your inbox at a fixed price."
+    "metaDescription": "Every quote gets a friendly check-in after 3 days and a last nudge after a week, so none go cold. Set up around your inbox at a fixed price.",
+    "example": {
+      "label": "Follow-up, 3 days after a quote",
+      "text": "Hi Sam, just checking the quote for the bathroom refit came through OK. Happy to answer any questions or hold a start date for you."
+    }
   },
   {
     "index": "02",
@@ -17,7 +21,11 @@
     "icon": "enquiries",
     "seoTitle": "Enquiry and lead follow-up",
     "blueprint": "enquiries",
-    "metaDescription": "Enquiries from your website, Facebook and Instagram in one list, each answered within minutes in your words. Fixed price, no new software."
+    "metaDescription": "Enquiries from your website, Facebook and Instagram in one list, each answered within minutes in your words. Fixed price, no new software.",
+    "example": {
+      "label": "Reply, sent 2 minutes after the enquiry",
+      "text": "Hi Sarah, thanks for getting in touch. Sorry to hear the boiler is playing up. I can come out Tuesday at 9:00. Book it here and it's yours."
+    }
   },
   {
     "index": "03",
@@ -27,7 +35,11 @@
     "icon": "social",
     "seoTitle": "Social media scheduling",
     "blueprint": "social",
-    "metaDescription": "Write a month of posts in one sitting, pick the days, and they go out to each channel on schedule. Set up around your accounts at a fixed price."
+    "metaDescription": "Write a month of posts in one sitting, pick the days, and they go out to each channel on schedule. Set up around your accounts at a fixed price.",
+    "example": {
+      "label": "Post, goes out Thursday 7:30am",
+      "text": "Fresh sourdough is back on the shelf this weekend. Order by 8pm Friday and collect from 7:30 Saturday, no queue."
+    }
   },
   {
     "index": "04",
@@ -37,7 +49,11 @@
     "icon": "invoices",
     "seoTitle": "Invoice chasing",
     "blueprint": "invoices",
-    "metaDescription": "Invoices go out when a job is done, with polite reminders at 7 and 14 days and payments matched for you. Works with Xero or QuickBooks. Fixed price."
+    "metaDescription": "Invoices go out when a job is done, with polite reminders at 7 and 14 days and payments matched for you. Works with Xero or QuickBooks. Fixed price.",
+    "example": {
+      "label": "Reminder, 7 days after the invoice",
+      "text": "Hi Mark, a friendly nudge that invoice 1042 for £340 is now due. You can pay in one tap here. Thanks again for the work."
+    }
   },
   {
     "index": "05",
@@ -47,7 +63,11 @@
     "icon": "booking",
     "seoTitle": "Online booking and reminders",
     "blueprint": "booking",
-    "metaDescription": "Customers book from your real availability, get a confirmation and a reminder, and can move or cancel without ringing you. Fixed price."
+    "metaDescription": "Customers book from your real availability, get a confirmation and a reminder, and can move or cancel without ringing you. Fixed price.",
+    "example": {
+      "label": "Reminder, the day before",
+      "text": "Hi Jess, see you tomorrow at 10:00 for a full groom with Biscuit. Need to move it? Change or cancel here."
+    }
   },
   {
     "index": "06",
@@ -57,7 +77,11 @@
     "icon": "questions",
     "seoTitle": "Answers to common questions",
     "blueprint": "questions",
-    "metaDescription": "Common questions by email, form or DM answered from replies you've approved; anything new comes to you. Not a chatbot. Fixed price."
+    "metaDescription": "Common questions by email, form or DM answered from replies you've approved; anything new comes to you. Not a chatbot. Fixed price.",
+    "example": {
+      "label": "Reply to a common question",
+      "text": "Hi Tom, yes, we cover Emsworth and Southbourne. Same-week visits are usually available. Book a slot here or reply and I'll call you."
+    }
   },
   {
     "index": "07",
@@ -67,7 +91,11 @@
     "icon": "reviews",
     "seoTitle": "Review requests",
     "blueprint": "reviews",
-    "metaDescription": "A day or two after each job, customers get a one-tap link to your Google reviews, with one reminder. Set up at a fixed price."
+    "metaDescription": "A day or two after each job, customers get a one-tap link to your Google reviews, with one reminder. Set up at a fixed price.",
+    "example": {
+      "label": "Message, 2 days after the job",
+      "text": "Hi Priya, thanks for choosing us for the new radiators. If you're happy with the work, a quick Google review really helps a small business. It's one tap."
+    }
   },
   {
     "index": "08",
@@ -76,7 +104,11 @@
     "slug": "inventory-alerts",
     "icon": "stock",
     "seoTitle": "Low-stock alerts",
-    "metaDescription": "Set a minimum for each product and get a text or email when stock drops below it, with how fast it's selling. Set up at a fixed price."
+    "metaDescription": "Set a minimum for each product and get a text or email when stock drops below it, with how fast it's selling. Set up at a fixed price.",
+    "example": {
+      "label": "Alert to you",
+      "text": "Low stock: Adult tee, size M. 3 left, selling about 6 a week. Reorder now to avoid running out before Saturday."
+    }
   },
   {
     "index": "09",
@@ -86,7 +118,11 @@
     "icon": "orders",
     "seoTitle": "Order and delivery updates",
     "blueprint": "orders",
-    "metaDescription": "Order, dispatch and delivery emails with tracking, sent automatically, so most \"where's my order?\" messages stop. Fixed price."
+    "metaDescription": "Order, dispatch and delivery emails with tracking, sent automatically, so most \"where's my order?\" messages stop. Fixed price.",
+    "example": {
+      "label": "Email to your customer",
+      "text": "Good news, Alex. Your order has been dispatched and should arrive Thursday. Track it here."
+    }
   },
   {
     "index": "10",
@@ -96,6 +132,10 @@
     "icon": "reporting",
     "seoTitle": "Weekly business report",
     "blueprint": "reporting",
-    "metaDescription": "Sales, enquiries and where they came from in one short report every Monday. No logging in to five dashboards. Set up at a fixed price."
+    "metaDescription": "Sales, enquiries and where they came from in one short report every Monday. No logging in to five dashboards. Set up at a fixed price.",
+    "example": {
+      "label": "Your Monday report",
+      "text": "Last week: 14 enquiries (9 from Google, 5 from Instagram), 6 jobs booked, £2,180 invoiced, £420 still overdue."
+    }
   }
 ]

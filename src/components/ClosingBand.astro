@@ -1,15 +1,19 @@
 ---
 import site from '../content/site.json';
 import Magnet from './react-bits/Magnet';
+interface Props { kind?: 'site' | 'automation' }
+const { kind = 'site' } = Astro.props;
 // The timeline uses today's date (filled in on the visitor's device) and only the existing
 // commitments: a fixed quote within 24 hours, then sites up to 5 pages live within 7 days.
 const tiles = [
   { k: 'Today', t: 'Free 20-min call', off: 0 },
   { k: 'Within 24 hours', t: 'Fixed quote', off: 1 },
-  { k: 'Up to 7 days later', t: 'Your site could be live', short: 'Could be live', off: 8 },
+  kind === 'automation'
+    ? { k: 'Usually 1 to 2 weeks', t: 'Running in your tools', short: 'Up and running', off: 0, fixed: true }
+    : { k: 'Up to 7 days later', t: 'Your site could be live', short: 'Could be live', off: 8 },
 ];
 ---
-<section data-fit="closing" class="band-deep cb relative overflow-hidden">
+<section data-fit="closing" data-kind={kind} class="band-deep cb relative overflow-hidden">
   <div class="cb-glow" aria-hidden="true"></div>
   <div class="container-z relative grid gap-6 py-8 md:gap-8 md:py-20 lg:grid-cols-12 lg:items-center lg:gap-8" data-reveal>
     <div class="lg:col-span-5">
@@ -25,12 +29,12 @@ const tiles = [
       <ol class="cb-line mt-4 max-md:mt-6">
         {tiles.map((t, i) => (
           <li class="cb-tile" style={`--i:${i}`}>
-            <span class="cb-date" data-off={t.off}>{t.k}</span>
+            <span class="cb-date" data-off={t.fixed ? undefined : t.off}>{t.k}</span>
             <span class="cb-t"><span class="max-sm:hidden">{t.t}</span><span class="sm:hidden">{t.short ?? t.t}</span></span>
           </li>
         ))}
       </ol>
-      <p class="mt-4 text-xs leading-relaxed text-deep-ink-2">For sites up to 5 pages. The 7 days start once your quote is accepted and your copy and photos are in. Miss it and you get £100 off.</p>
+      <p class="mt-4 text-xs leading-relaxed text-deep-ink-2">{kind === 'automation' ? 'Focused workflows usually ship within 1 to 2 weeks, tested on real examples from your business first.' : <>For sites up to 5 pages. The 7 days start once your quote is accepted and your copy and photos are in. Miss it and you get £100 off.</>}</p>
     </div>
   </div>
 </section>
@@ -63,7 +67,7 @@ const tiles = [
   // Name the visitor's business on the last tile if they tried it in the hero
   onPreview((p) => {
     const r = resolve(p);
-    document.querySelectorAll<HTMLElement>('.cb-tile:last-child .cb-t').forEach((el) => (el.firstElementChild!.textContent = r.typed ? `${r.name} could be live` : 'Your site could be live'));
+    document.querySelectorAll<HTMLElement>('.cb-tile:last-child .cb-t').forEach((el) => { if (el.closest('[data-kind="automation"]')) return; el.firstElementChild!.textContent = r.typed ? `${r.name} could be live` : 'Your site could be live'; });
   });
   // Swap the relative labels for real dates, e.g. "Thu 26 Nov" → "Sat 28 Nov" → "Sat 5 Dec".
   const fmt = new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });

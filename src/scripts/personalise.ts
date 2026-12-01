@@ -113,10 +113,12 @@ export const save = (p: Preview) => {
 
 export const resolve = (p: Preview) => {
   const t = trades[p?.trade ?? ''] ?? trades.plumber;
-  const typed = (p?.name ?? '').replace(/\s+/g, ' ').trim().slice(0, 26);
+  const full = (p?.name ?? '').replace(/\s+/g, ' ').trim().slice(0, 60);
+  // Mock-ups have room for about 24 characters: cut at a word, never mid-word
+  const typed = full.length <= 24 ? full : (full.slice(0, 24).replace(/\s+\S*$/, '') || full.slice(0, 24)) + '…';
   const name = typed || t.name;
-  const slug = typed.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '');
-  return { t, name, typed: !!typed, initial: name.charAt(0).toUpperCase(), domain: slug ? `${slug}.co.uk` : 'yourbusiness.co.uk' };
+  const slug = full.split(' ').slice(0, 3).join(' ').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '');
+  return { t, name, full: full || t.name, typed: !!typed, initial: name.charAt(0).toUpperCase(), domain: slug ? `${slug}.co.uk` : 'yourbusiness.co.uk' };
 };
 
 export const onPreview = (fn: (p: Preview) => void) => {

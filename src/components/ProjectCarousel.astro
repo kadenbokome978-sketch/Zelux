@@ -221,8 +221,8 @@ const badge = (w: Work) => (w.isPlaceholder ? 'In build' : w.status.includes('Co
       prev.disabled = i <= 0;
       next.disabled = i >= slides.length - 1;
       // Edge fades only where there's another slide to see
-      track.style.setProperty('--fl', i > 0 ? '56px' : '0px');
-      track.style.setProperty('--fr', i < slides.length - 1 ? '56px' : '0px');
+      track.style.setProperty('--fl', i > 0 ? '24px' : '0px');
+      track.style.setProperty('--fr', i < slides.length - 1 ? '32px' : '0px');
     };
     const paintActive = (i: number) => slides.forEach((s, j) => s.classList.toggle('is-active', j === i));
 

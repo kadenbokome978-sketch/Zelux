@@ -41,7 +41,7 @@ const serviceIcon: Record<string, string> = { websites: 'website', automation: '
       <section id={s.slug} class="scroll-mt-20 overflow-hidden rounded-[calc(var(--radius-card)+0.5rem)] border border-hairline bg-paper" data-reveal>
         <div class="grid lg:grid-cols-12">
           <div class:list={['p-6 md:p-10 lg:col-span-6', 'bg-surface']}>
-            <span class:list={['grid h-14 w-14 place-items-center rounded-[16px]', 'bg-accent text-on-accent']}>
+            <span class:list={['grid h-14 w-14 place-items-center rounded-[16px]', 'bg-accent-tint text-accent-hover']}>
               <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icons[serviceIcon[s.slug]]} /></svg>
             </span>
             <p class="mt-6 font-mono text-[0.6875rem] uppercase tracking-[0.12em] text-accent-hover">{s.index} · Fixed price · quoted within 24 hours</p>
