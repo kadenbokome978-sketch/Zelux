@@ -1,0 +1,9 @@
+Business: Wrenmouth Surf School
+Type: Surf school (a fictional brand, a concept site by Zelux)
+
+What the site does well:
+- Every section rises and falls like a tide as you scroll, and the surf footage moves in step with your thumb.
+- A live tide gauge rides the waterline, so the page feels like the sea it is selling.
+- Booking is built around the tide: pick a day, see its tide chart, choose a window and get a tide pass in six taps.
+
+Credit: Footage from Mixkit (Mixkit Stock Video Free License)
