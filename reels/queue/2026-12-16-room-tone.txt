@@ -1,0 +1,9 @@
+Business name: Room Tone
+Type of business: Recording studio (fictional concept)
+
+The site plays like a record: each section is a track, the footage scrubs as you scroll, a real timecode counts in the header and the VU meters bounce with your scroll speed.
+Booking works like a session in a music app: pick a room, tap a free slot on the session board, set your hours and kit, then hit record.
+Your booking comes back as a printed track sheet with your room, time and engineer, so the last thing you see feels like the start of the session.
+
+A concept site by Zelux. Room Tone is a fictional recording studio.
+Footage from Mixkit (Mixkit Stock Video Free License).
