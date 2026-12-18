@@ -1,0 +1,10 @@
+Business name: Proofhouse
+Type of business: Sourdough bakery (fictional concept)
+
+What the site does well:
+- The page reads like a recipe card: a checklist on the left ticks itself off as you scroll from flour to bake, and the baker's numbers count up with you.
+- The footage is shown through a scored loaf that opens as you scroll, so the video and the scroll move together.
+- Ordering is simple and fun: drop loaves onto a bread board, pick a morning that still has bread, choose a hatch time and get a paper bag with your order on the label.
+
+A concept site by Zelux. Proofhouse is a fictional sourdough bakery.
+Footage from Mixkit (Mixkit Stock Video Free License).
