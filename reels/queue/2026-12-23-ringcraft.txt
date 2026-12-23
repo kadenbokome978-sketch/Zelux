@@ -1,0 +1,10 @@
+Business name: Ringcraft
+Type of business: Boxing gym for beginners (fictional concept)
+
+What the site does well:
+The whole story plays out as five rounds on one stage: real boxing footage moves with your scroll, and each round hands over in its own way (tape wrapping across the screen, a slip, a round card, a focus pull).
+The navigation is a strip of hand-wrap tape that unrolls as you scroll, with a round clock in the header counting down each round.
+Booking is a fight card: pick your opponent (the heavy bag, the pads, the rope or the clock), your rounds, a night, your name and a ring name, and a fight poster fills in as you go.
+
+Footage from Mixkit (Mixkit Stock Video Free License).
+A concept site by Zelux.
