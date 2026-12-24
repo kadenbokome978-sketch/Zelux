@@ -1,0 +1,10 @@
+Business name: Lobwell
+Type of business: Tennis club for adults starting out or coming back to the game (fictional concept)
+
+What the site does well:
+The story is one game of tennis on a single stage: real court footage plays inside a giant ball-shaped window as you scroll, and every point hands over its own way (the ball drops and bounces, flips like a coin, a net sweeps down, the view zooms through).
+The navigation is a scoreboard (Love, 15, 30, 40, Game) that lights up as you go, with a rally counter that ticks up and a headline that fills in word by word.
+Booking puts your name on the club's court board: pick your ball colour, a session and a day, then tap a free court and your name tag drops into the slot.
+
+Footage from Mixkit (Mixkit Stock Video Free License).
+A concept site by Zelux.
